@@ -4,7 +4,7 @@ Common Lisp implementation of various AI/statistics related things.
 
 |---------+-------------------------------------------|
 | source  | git:https://github.com/melisgl/micmac.git |
-| commit  | cffabdc                                   |
+| commit  | 5a916a4                                   |
 | systems | micmac                                    |
 |---------+-------------------------------------------|
    
